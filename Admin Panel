@@ -1,39 +1,120 @@
+```json
 {
-    "RequestUID": "Ark-Nucleus/WebUI",
-    "UUID": "MyCoolNewServerInfoPage",
-    "Data": {
-        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Tabbed_v1.DU_Panel_Tabbed_v1_C",
+  "RequestUID": "Ark-Nucleus/WebUI",
+  "UUID": "DusthollowServerInfo",
+  "Data": {
+    "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Tabbed_v1.DU_Panel_Tabbed_v1_C",
+    "Props": {
+      "UUID": "MainTab",
+      "Fill": 1
+    },
+    "UICache": {
+      "SaveFile": "DusthollowServerPage"
+    },
+    "Tabs": [
+      {
+        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Category_v1.DU_Panel_Category_v1_C",
         "Props": {
-            "UUID": "MainTab",
-            "Fill": 1
+          "Title": "Dusthollow Ark",
+          "Note": "Broadcasting Beyond the Dust • Long-Term PvE Survival",
+          "Fill": 1
         },
-        "UICache": {
-            "SaveFile": "CustomServerPage-MainTab"
+        "UIItems": [
+          {
+            "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_Image_v1.DU_View_Image_v1_C",
+            "Props": {
+              "Image": "https://raw.githubusercontent.com/bosloki226-dot/Dusthollow_Network_Logo/main/dusthollow_logo.png",
+              "Width": 160,
+              "Height": 160,
+              "Padding": [10, 10, 10, 20]
+            }
+          },
+          {
+            "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+            "Props": {
+              "Text": "Welcome to Dusthollow Ark",
+              "FontSize": 28,
+              "Justification": "Center",
+              "Padding": [5, 5, 5, 10]
+            }
+          },
+          {
+            "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+            "Props": {
+              "Text": "A stable, community-first ARK: Survival Ascended PvE experience built for long-term play.",
+              "FontSize": 15,
+              "Justification": "Center",
+              "Padding": [5, 5, 5, 20]
+            }
+          },
+          {
+            "Widget": "/Ark-Nucleus/SharedContent/Widgets/Action/DU_Action_Button_v1.DU_Action_Button_v1_C",
+            "Props": {
+              "Label": "Join the Dusthollow Discord",
+              "Image": "/Ark-Nucleus/SharedContent/Textures/Icons/T_Nucleus_DiscordLogo.T_Nucleus_DiscordLogo",
+              "Padding": [5, 5, 5, 5]
+            },
+            "OnClickEvent": {
+              "Url": "https://discord.gg/BDrhGmxnSa"
+            }
+          }
+        ]
+      },
+      {
+        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Category_v1.DU_Panel_Category_v1_C",
+        "Props": {
+          "Title": "Frequently Asked Questions",
+          "Note": "Dusthollow Network • ARK: Survival Ascended PvE",
+          "Fill": 1
         },
-        "Tabs": [
-            {
-                "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Border_v1.DU_Panel_Border_v1_C",
-                "Props": {
-                    "Title": "$$SERVER$:$HOME",
-                    "Note": "$$SERVER$:$HOME_NOTE",
-                    "Fill": 1,
-                    "Image": "https://cdn.survivetheark.com/uploads/monthly_2024_06/ASA_SummerBash_CC_416_28_June_StA_Cover_1200x675.png.4946192f6ccf8ff774755c978d73384b.png"
-                },
-                "UIItems": [
-                    {
-                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_HorizontalBox_v1.DU_Panel_HorizontalBox_v1_C",
-                        "Props": {
-                            "Fill": 1
-                        },
-                        "UIItems": [
-                            {
-                                "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_VerticalBox_v1.DU_Panel_VerticalBox_v1_C",
-                                "Props": {
-                                    "Fill": 1,
-                                    "Padding": [
-                                        30,
-                                        30,
-                                        30,
+        "UIItems": [
+          {
+            "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_VerticalScrollBox_v1.DU_Panel_VerticalScrollBox_v1_C",
+            "Props": { "Fill": 1 },
+            "UIItems": [
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "Q: What is Dusthollow Ark?", "FontSize": 16 } },
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "A: Dusthollow Ark is a long-term PvE server focused on stability, cooperation, and balanced progression.", "FontSize": 12 } },
+
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "Q: Is this a PvP server?", "FontSize": 16 } },
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "A: No. Dusthollow Ark is strictly PvE. No raiding, no open PvP, no griefing.", "FontSize": 12 } },
+
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "Q: Does the server wipe?", "FontSize": 16 } },
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "A: No routine wipes. Wipes only occur if absolutely required due to major updates or technical issues.", "FontSize": 12 } },
+
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "Q: Are rates boosted?", "FontSize": 16 } },
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "A: Yes. Rates are boosted but balanced to reduce grind while preserving progression.", "FontSize": 12 } },
+
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "Q: Can I suggest mods or changes?", "FontSize": 16 } },
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "A: Yes. Community feedback is encouraged via our Discord.", "FontSize": 12 } }
+            ]
+          }
+        ]
+      },
+      {
+        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Category_v1.DU_Panel_Category_v1_C",
+        "Props": {
+          "Title": "Server Rules & Guidelines",
+          "Note": "Fair Play • Cooperation • Stability",
+          "Fill": 1
+        },
+        "UIItems": [
+          {
+            "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_VerticalScrollBox_v1.DU_Panel_VerticalScrollBox_v1_C",
+            "Props": { "Fill": 1 },
+            "UIItems": [
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "1. Respect all players. Harassment, hate speech, or toxic behavior is not tolerated.", "FontSize": 14 } },
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "2. PvE only. No griefing, trolling, or intentionally disrupting other players.", "FontSize": 14 } },
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "3. Keep builds reasonable. Excessive structure spam may be removed.", "FontSize": 14 } },
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "4. Do not exploit bugs, duplication, or unintended mechanics.", "FontSize": 14 } },
+              { "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C", "Props": { "Text": "5. Admin decisions are final, but feedback is always welcome.", "FontSize": 14 } }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
+```
                                         30
                                     ]
                                 },
